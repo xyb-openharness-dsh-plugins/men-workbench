@@ -1,0 +1,55 @@
+{
+  "disease": "Multiple Endocrine Neoplasia (MEN1 / MEN2)",
+  "diseaseZh": "多发性内分泌腺瘤病（MEN1/MEN2）",
+  "source": "ClinicalTrials.gov API v2",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T11:13:20.018Z",
+  "recordCount": 51,
+  "dbCount": 51,
+  "sourceStatusRows": 5,
+  "queries": [
+    {
+      "query": "Multiple Endocrine Neoplasia Type 1",
+      "source_id": "ctgov-men1",
+      "state": "ok",
+      "total_count": 315,
+      "fetched_count": 50
+    },
+    {
+      "query": "Multiple Endocrine Neoplasia Type 2",
+      "source_id": "ctgov-men2",
+      "state": "ok",
+      "total_count": 131,
+      "fetched_count": 50
+    },
+    {
+      "query": "Multiple Endocrine Neoplasia",
+      "source_id": "ctgov-men-general",
+      "state": "ok",
+      "total_count": 841,
+      "fetched_count": 50
+    },
+    {
+      "query": "Medullary Thyroid Carcinoma",
+      "source_id": "ctgov-mtc",
+      "state": "ok",
+      "total_count": 192,
+      "fetched_count": 50
+    },
+    {
+      "query": "RET Mutation Solid Tumor",
+      "source_id": "ctgov-ret-net",
+      "state": "ok",
+      "total_count": 11,
+      "fetched_count": 11
+    }
+  ],
+  "files": {
+    "trials.jsonl": {
+      "sha256": "d8eff4da9f424d41f06d3966a9c44efa67394d491747d2898b49455716adb493"
+    },
+    "trials.sqlite": {
+      "sha256": "60ad82f042e732e0d551f262d707894cd699b905e8a4e80b14b0a45d39843a12"
+    }
+  }
+}
