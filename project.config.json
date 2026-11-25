@@ -1,0 +1,16 @@
+{
+  "packageName": "@xyb-community/men-workbench",
+  "title": "小腺宝 · 多发性内分泌腺瘤病工作台 (MEN1/MEN2)",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/men-workbench",
+  "description": "面向多发性内分泌腺瘤病（MEN1/MEN2 · 小腺宝 MenPal · 罕见病 #51 / 国家目录 #291）患者与照护者的本机优先工作台：RET/MEN1 基因分型与预防性甲状腺切除时机、降钙素/CEA/PTH/血钙/甲氧基肾上腺素类等 4 组 8 项指标与一图秀、Selpercatinib/Vandetanib/SSA/PRRT 治疗历程与多学科随访专护",
+  "slug": "men",
+  "targetUsers": "MEN1 与 MEN2A/MEN2B 患者、家系 RET/MEN1 携带者、照护者及内分泌/甲状腺肿瘤随访临床团队",
+  "scenario": "多发性内分泌腺瘤病涉及甲状腺髓样癌、甲状旁腺功能亢进、嗜铬细胞瘤、垂体瘤及胃肠胰神经内分泌肿瘤等多腺体终身协同监测、靶向治疗与家系筛查",
+  "completion": "完成 4 组 8 项内分泌与肿瘤指标、一图秀双基线样条、RET/MEN1 分子分型与治疗历程、ClinicalTrials.gov 真实试验匹配、22 节病种百科与双门禁/视觉验收后装机交付",
+  "coreFlow": [
+    "录入 MEN1/MEN2A/MEN2B 分型、RET/MEN1 胚系突变位点、降钙素/PTH/甲氧基肾上腺素基线与既往手术用药历程",
+    "追踪降钙素、CEA、PTH、校正血钙、血浆游离 MN/NMN、PRL/IGF-1 与 CgA 趋势，联动靶向/手术治疗与多学科随访及临床试验匹配"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.6
+}

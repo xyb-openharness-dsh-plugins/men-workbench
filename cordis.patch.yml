@@ -1,0 +1,5 @@
+- insert:
+    - id: men-main
+      name: "@xyb-community/men-workbench"
+      config:
+        root: !!js dshHomePath('men')
